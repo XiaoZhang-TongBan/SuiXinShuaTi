@@ -1,0 +1,1562 @@
+[
+  {
+    "id": 1,
+    "chapter": "单词",
+    "stem": "The tower is _____________ called Big Ben.",
+    "options": [
+      "pop",
+      "popularity",
+      "popular",
+      "popularly"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "chapter": "单词",
+    "stem": "It is this bell __________ chimes out the quarter hours to the people of London.",
+    "options": [
+      "why",
+      "what",
+      "that",
+      "how"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "chapter": "单词",
+    "stem": "There was an unexpected ___________ on August 12, 1945.",
+    "options": [
+      "lap",
+      "lapse",
+      "slow",
+      "slow down"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "chapter": "单词",
+    "stem": "On June 17, 1744, the officials from Maryland and Virginia ___________ a talk with the Indians of the Six Nations.",
+    "options": [
+      "held",
+      "was holding",
+      "had held",
+      "had been held"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "chapter": "单词",
+    "stem": "In a letter the next day they refused the offer as _________.",
+    "options": [
+      "followed",
+      "follow",
+      "following",
+      "follows"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "chapter": "单词",
+    "stem": "Several of our young people were ____________ brought up at the colleges of the northern provinces.",
+    "options": [
+      "previous",
+      "before",
+      "formerly",
+      "former"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "chapter": "单词",
+    "stem": "We are, however, not the less __________ by your kind offer, though we refuse to accept it.",
+    "options": [
+      "grate",
+      "thanking",
+      "obliged",
+      "obliging"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "chapter": "单词",
+    "stem": "Big Ben ____ out the quarter hours now for nearly half a century.",
+    "options": [
+      "has been chiming",
+      "chimed",
+      "has chiming",
+      "chiming"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "chapter": "单词",
+    "stem": "The clock that ____ the chiming of Big Ben keeps good time.",
+    "options": [
+      "regulated",
+      "regulates",
+      "regulating",
+      "regulation"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "chapter": "单词",
+    "stem": "Note-taking is a ___________ that can help you do well in all your schoolwork.",
+    "options": [
+      "able",
+      "capable",
+      "ability",
+      "skill"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "chapter": "单词",
+    "stem": "In 1957 a doctor in Singapore ___________ that hospitals were treating an unusual number of influenza like cases.",
+    "options": [
+      "noticed",
+      "notice",
+      "watched",
+      "watch"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "chapter": "单词",
+    "stem": "At the hospital the doctor ____________ that the outbreak was because of a virus-group",
+    "options": [
+      "conformed",
+      "confirm",
+      "recognize",
+      "recognized"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "chapter": "单词",
+    "stem": "W.H.O. ____________ the important news together with reports of the same kind of outbreak in Hong Kong.",
+    "options": [
+      "has published",
+      "published",
+      "publishing",
+      "publish"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "chapter": "单词",
+    "stem": "____________ the virus, the two doctors now made tests on some selected animals.",
+    "options": [
+      "Having been divided",
+      "Having been separated",
+      "Having divided",
+      "Having separated"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "chapter": "单词",
+    "stem": "These experiments showed that the new virus __________ easily.",
+    "options": [
+      "widespread",
+      "is spreading",
+      "spread",
+      "spreads"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "chapter": "单词",
+    "stem": "Professor Taiju Matsuzawa wanted to find out how the __________ of aging could be slowed down.",
+    "options": [
+      "procedure",
+      "processing",
+      "process",
+      "courses"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "chapter": "单词",
+    "stem": "He set about measuring brain ________________ of a thousand people of different ages.",
+    "options": [
+      "volumes",
+      "volume",
+      "cubes",
+      "cube"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "chapter": "单词",
+    "stem": "Computer technology enabled the researchers to obtain _____________ measurements of the volume of the brain.",
+    "options": [
+      "precisely",
+      "precise",
+      "accurately",
+      "exactly"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "chapter": "单词",
+    "stem": "There is a simple ___________ to the contraction normally associated with age—using the head.",
+    "options": [
+      "remedies",
+      "remedy",
+      "cures",
+      "treat"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "chapter": "单词",
+    "stem": "Matsuzawa’s findings show that thinking can prevent the brain from ____________.",
+    "options": [
+      "shrinks",
+      "shrinking",
+      "shrunk",
+      "shrink"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "chapter": "单词",
+    "stem": "In politics, an unknown ___________ for office who wins a nomination or election is called a “dark horse”.",
+    "options": [
+      "applicants",
+      "applicant",
+      "candidates",
+      "candidate"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "chapter": "单词",
+    "stem": "As a political phrase, “dark horse” __________ for the first time in the national Democratic Party congress of 1844.",
+    "options": [
+      "disappeared",
+      "disappear",
+      "appeared",
+      "appear"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "chapter": "单词",
+    "stem": "But as a national leader, he was considered a political _____.",
+    "options": [
+      "nobody",
+      "anybody",
+      "somebody",
+      "figure"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "chapter": "单词",
+    "stem": "After the 1844 congress, the “dark horse” candidates became an ____________ fact of national political life.",
+    "options": [
+      "establishment",
+      "established",
+      "establishing",
+      "establish"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "chapter": "单词",
+    "stem": "The invention of the dark horse was in itself a __________ product of our professional politics.",
+    "options": [
+      "remarkably",
+      "remarkable",
+      "remarked",
+      "remark"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "chapter": "单词",
+    "stem": "Death Valley is one of the most famous deserts in the United States, ___________ a wide area with its alkali sand.",
+    "options": [
+      "covering",
+      "covers",
+      "covered",
+      "cover"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "chapter": "单词",
+    "stem": "Death Valley's _____________ name dates back to 1849.",
+    "options": [
+      "now",
+      "nowadays",
+      "presenting",
+      "present"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "chapter": "单词",
+    "stem": "Today Death Valley ______________ a National Monument.",
+    "options": [
+      "have been declared",
+      "has been declared",
+      "had been declared",
+      "has been declaring"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "chapter": "单词",
+    "stem": "One of the most ______________ and colorful parts of Death Valley is the Devil's Golf Course.",
+    "options": [
+      "astonishes",
+      "astonished",
+      "astonishing",
+      "astonish"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "chapter": "单词",
+    "stem": "Sand sculptures stand on a frightening ground, as evening shadows move and _____________.",
+    "options": [
+      "lengthened",
+      "lengthen",
+      "length",
+      "long"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "chapter": "单词",
+    "stem": "Many animals ____________ their food because they see it. So do humans.",
+    "options": [
+      "recognized",
+      "recognize",
+      "admitted",
+      "admit"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "chapter": "单词",
+    "stem": "Although there are many different types of food, some animals spend their lives ___________ only one type.",
+    "options": [
+      "eating",
+      "eats",
+      "have eating",
+      "ate"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "chapter": "单词",
+    "stem": "Other animals eat only one type of food even when _______ the choice.",
+    "options": [
+      "given",
+      "were given",
+      "they give",
+      "are given"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "chapter": "单词",
+    "stem": "In countries such as France and Britain, people eat foods __________ too much sugar.",
+    "options": [
+      "within",
+      "by",
+      "at",
+      "with"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "chapter": "单词",
+    "stem": "Choosing the right food, therefore, has become an ________ of study in modern life.",
+    "options": [
+      "field",
+      "branch",
+      "area",
+      "subject"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "chapter": "单词",
+    "stem": "There are many disadvantages in ___________ pupils.",
+    "options": [
+      "stream",
+      "streaming",
+      "dividing",
+      "divide"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "chapter": "单词",
+    "stem": "It is rather unreal to grade people just according to their ____________ ability.",
+    "options": [
+      "study",
+      "intelligence",
+      "intellect",
+      "intellectual"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "chapter": "单词",
+    "stem": "The pupils often work in groups: this gives them the opportunity to learn to ____________, to share, and to develop leadership skills.",
+    "options": [
+      "cooperate",
+      "cooperation",
+      "cooperating",
+      "operate"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "chapter": "单词",
+    "stem": "We teach them the skills they need in order to do this _____.",
+    "options": [
+      "emotionally",
+      "effective",
+      "efficient",
+      "efficiently"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "chapter": "单词",
+    "stem": "We expect our pupils to do their best, not their least, and we give them every encouragement to ___________ this goal.",
+    "options": [
+      "attain",
+      "attaining",
+      "aim",
+      "aiming"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "chapter": "单词",
+    "stem": "All our dreams have something to do with our feelings, fears, longings, wishes, needs and ___________.",
+    "options": [
+      "remember",
+      "memorizing",
+      "memories",
+      "memory"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "chapter": "单词",
+    "stem": "The subject of your dream usually comes from something that has an ___________ on you while you are sleeping.",
+    "options": [
+      "affect",
+      "affects",
+      "effects",
+      "effect"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "chapter": "单词",
+    "stem": "A man was __________ and the back of his hand was rubbed with a piece of absorbed cotton.",
+    "options": [
+      "sleep",
+      "asleep",
+      "slept",
+      "oversleep"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "chapter": "单词",
+    "stem": "Their explanations of dreams are not accepted by everyone, but they offer an interesting _____________ the problem.",
+    "options": [
+      "approach to",
+      "approach of",
+      "method to",
+      "ways of"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "chapter": "单词",
+    "stem": "Dreams are a way of having your wishes ____________.",
+    "options": [
+      "carried out",
+      "carry out",
+      "carried in",
+      "carry in"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "chapter": "单词",
+    "stem": "The entertainment profession or “show business” ________ many young people.",
+    "options": [
+      "absorb",
+      "absorbs",
+      "attracts",
+      "attract"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "chapter": "单词",
+    "stem": "Talent is not enough, because show business is as _________ as any other business.",
+    "options": [
+      "competing",
+      "competitive",
+      "compete",
+      "competes"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "chapter": "单词",
+    "stem": "“Pop” ___________ “popular” and a pop singer has to work very hard to become popular.",
+    "options": [
+      "stands for",
+      "stand for",
+      "means for",
+      "mean for"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "chapter": "单词",
+    "stem": "Sometimes their _________ get so hysterical that they do anything to get a \"souvenir\".",
+    "options": [
+      "enthusiastic",
+      "enthusiasm",
+      "feeling",
+      "emotional"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "chapter": "单词",
+    "stem": "He must always keep smiling for the __________ of his public.",
+    "options": [
+      "willing",
+      "willingness",
+      "good",
+      "benefit"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "chapter": "单词",
+    "stem": "Oceanography has been ____________ as \"The application of all sciences to the study of the sea\".",
+    "options": [
+      "confirmed",
+      "definite",
+      "confined",
+      "defined"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "chapter": "单词",
+    "stem": "For most people the sea was ____________.",
+    "options": [
+      "remote",
+      "backward",
+      "crude",
+      "forward"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "chapter": "单词",
+    "stem": "The engineers had to know the depth profile of the route to __________ the length of cable that had to be manufactured.",
+    "options": [
+      "evaluate",
+      "estimate",
+      "asset",
+      "rate"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "chapter": "单词",
+    "stem": "Later, some of his findings ___________ much popular interest in his book The Physical Geography of the Sea.",
+    "options": [
+      "rose",
+      "arose",
+      "aroused",
+      "raised"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "chapter": "单词",
+    "stem": "In 1872 Thomson led a scientific ____________, which lasted for four years and brought home thousands of samples from the sea.",
+    "options": [
+      "expeditions",
+      "expedition",
+      "adventure",
+      "adventures"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "chapter": "单词",
+    "stem": "By 2100, more than half of the more than 7000 languages spoken on Earth will _____________ disappear.",
+    "options": [
+      "impossible",
+      "likely",
+      "possible",
+      "like"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 57,
+    "chapter": "单词",
+    "stem": "Words that ______________ a particular cultural practice or idea rarely translate precisely into another language.",
+    "options": [
+      "describe",
+      "describes",
+      "depicts",
+      "portrays"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "chapter": "单词",
+    "stem": "Throughout human history, the languages of powerful groups have spread while the languages of smaller cultures have become ___________.",
+    "options": [
+      "running out",
+      "run out",
+      "excess",
+      "extinct"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "chapter": "单词",
+    "stem": "The rate of language disappearance has quickened ___________ in recent years.",
+    "options": [
+      "dramatically",
+      "dramatic",
+      "drastic",
+      "drama"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "chapter": "单词",
+    "stem": "The space age ___________ began on October 4, 1957.",
+    "options": [
+      "officially",
+      "official",
+      "formal",
+      "form"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "chapter": "阅读",
+    "stem": "Big Ben is really the ______________.",
+    "options": [
+      "big clock tower of the Palace of Westminster",
+      "the great bell in the clock tower of the Palace of Westminster",
+      "the exclusive radio signal of the BBC",
+      "the great bell in the clock tower of the BBC"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "chapter": "阅读",
+    "stem": "The year 1959 was the ______________.",
+    "options": [
+      "59th anniversary of Big Ben",
+      "100th anniversary of Big Ben",
+      "last year Big Ben was heard",
+      "year in which Big Ben was restored"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "chapter": "阅读",
+    "stem": "Big Ben was named after ______________.",
+    "options": [
+      "Benjamin Disraeli",
+      "Benjamin Franklin",
+      "Sir Benjamin Hall",
+      "Queen Victoria's godson"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "chapter": "阅读",
+    "stem": "In 1939, the Royal Astronomer found that the clock that regulates the chiming of Big Ben __________.",
+    "options": [
+      "was usually very inaccurate",
+      "lost 24 hours in 290 days",
+      "had a very small margin of error most of the time",
+      "no good time due to war damage"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "chapter": "阅读",
+    "stem": "On August 12, 1945, Big Ben’s clock was ____________.",
+    "options": [
+      "five minutes faster",
+      "five minutes slow",
+      "fifteen minutes faster",
+      "fifteen minutes slow"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "chapter": "阅读",
+    "stem": "The passage is about _________.",
+    "options": [
+      "the talk between the Indians and the officials",
+      "the colleges of the northern provinces",
+      "the educational values of the Indians",
+      "the problems of the Americans in the mid-eighteenth century"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "chapter": "阅读",
+    "stem": "The Indians' chief purpose in writing the letter seems to be to ________.",
+    "options": [
+      "politely refuse a friendly offer",
+      "express their opinions on equal treatment",
+      "show their pride",
+      "describe Indian customs"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "chapter": "阅读",
+    "stem": "According to the letter, the Indians believed that _________.",
+    "options": [
+      "it would be better for their boys to receive some schooling",
+      "they were being hurt by the offer",
+      "they knew more about science than the officials",
+      "they had a better way of education young men"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 69,
+    "chapter": "阅读",
+    "stem": "Different from the officials' view of education, the Indians thought ________.",
+    "options": [
+      "young women should also be educated",
+      "they had different objects of education",
+      "they taught different branches of science",
+      "they should teach the sons of the officials first"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "chapter": "阅读",
+    "stem": "The mood of the letter as a whole is best described as __________.",
+    "options": [
+      "angry",
+      "polite",
+      "pleasant",
+      "inquiring"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "chapter": "阅读",
+    "stem": "The Asian flu mentioned in the passage ____.",
+    "options": [
+      "had something to do with a virus group B",
+      "was reported to W.H.O. in Geneva by a doctor in Hong Kong",
+      "broke out not only in Singapore but also in Hong Kong",
+      "was taken from the throats of the patients in a hospital in Singapore"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "chapter": "阅读",
+    "stem": "London doctors considered ____________.",
+    "options": [
+      "Asian flu as a bad cold",
+      "there were three main types of influenza",
+      "it was necessary to test the other groups of virus besides group A",
+      "the influenza called “Asian flu” is a new one"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "chapter": "阅读",
+    "stem": "The Singapore doctor helped the world by _______________.",
+    "options": [
+      "making those with Asian flu well again",
+      "killing the virus that caused Asian flu",
+      "finding the sub-group of the virus",
+      "reporting the outbreak to Geneva"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "chapter": "阅读",
+    "stem": "The Asian flu virus _______________.",
+    "options": [
+      "was a killer",
+      "was very weak",
+      "could reproduce very quickly",
+      "died very fast"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "chapter": "阅读",
+    "stem": "The passage mainly talks about __________.",
+    "options": [
+      "the finding and research of the “Asian flu”",
+      "we must stop us from catching Asian flu",
+      "doctors should pay attention to patients",
+      "careful observation and research can make a new discover"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "chapter": "阅读",
+    "stem": "The team of doctors wanted to find out __________________.",
+    "options": [
+      "why certain people age sooner than others",
+      "how to make people live longer",
+      "the size of certain people’s brains",
+      "which people are most intelligent"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "chapter": "阅读",
+    "stem": "Their research findings are based on _______________.",
+    "options": [
+      "survey of farmers in northern Japan",
+      "tests performed on a thousand old people",
+      "the study of brain volumes of different people",
+      "the latest development of computer technology"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "chapter": "阅读",
+    "stem": "The word “subjects” in Paragraph 5 means ___________.",
+    "options": [
+      "something to be considered",
+      "branches of knowledge studied",
+      "persons chosen to be studied in an experiment",
+      "any member of a state except the supreme ruler"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "chapter": "阅读",
+    "stem": "According to the passage, which people seem to age slower than the others?",
+    "options": [
+      "Lawyers.",
+      "Farmers.",
+      "Clerks.",
+      "Shop assistants."
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 80,
+    "chapter": "阅读",
+    "stem": "It can be concluded from Matsuzawa’s tests that ___________.",
+    "options": [
+      "computer technology offers new remedies to the contraction of the brain",
+      "physical training is a simple remedy to the contraction of the brain",
+      "physical training can prevent the brain from shrinking",
+      "thinking is a simple remedy to the contraction of the brain"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 81,
+    "chapter": "阅读",
+    "stem": "A “dark horse” refers to ______________.",
+    "options": [
+      "a horse whose fur coat is black",
+      "a horse in a race that is judged unlikely to succeed",
+      "a political candidate unexpectedly nominated",
+      "both B & C"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 82,
+    "chapter": "阅读",
+    "stem": "When the phrase “dark horse” was first used?",
+    "options": [
+      "1844.",
+      "1839.",
+      "1831.",
+      "1835."
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 83,
+    "chapter": "阅读",
+    "stem": "When did “dark horse” appear for the first time in the political circle?",
+    "options": [
+      "1844.",
+      "1839.",
+      "1831.",
+      "1835."
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 84,
+    "chapter": "阅读",
+    "stem": "Who was the first “dark horse” in the political circle?",
+    "options": [
+      "British Prime Minister Benjamin Disrael.",
+      "The 11th President of the United States, James Knox Polk.",
+      "Former President of the United States, Martin Van Buren.",
+      "One of the Democratic Party leaders, George Bancroft."
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 85,
+    "chapter": "阅读",
+    "stem": "What’s the author’s attitude toward to the phrase “dark horse”?",
+    "options": [
+      "Negative.",
+      "Indifferent.",
+      "Positive.",
+      "Neutral."
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 86,
+    "chapter": "阅读",
+    "stem": "_____________ is the lowest place in the desert.",
+    "options": [
+      "Death Valley",
+      "Alkali sand",
+      "Salt water pool",
+      "Bad water"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 87,
+    "chapter": "阅读",
+    "stem": "The name “Death valley” comes from ____________.",
+    "options": [
+      "an Indian name",
+      "the death of the miners",
+      "the local people",
+      "a National Monument"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 88,
+    "chapter": "阅读",
+    "stem": "From the passage we can learn that ______________.",
+    "options": [
+      "no one had ever known the desert before the miners",
+      "it's still not easy to travel across the desert",
+      "people can find gas-stations, cafes and hotels in the desert",
+      "people have changed the natural sight of the desert"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 89,
+    "chapter": "阅读",
+    "stem": "The Devil's Golf Course is famous for _____________.",
+    "options": [
+      "the terrible sights",
+      "the moon-like sights",
+      "the dream-like sights",
+      "the ever-changing sights"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 90,
+    "chapter": "阅读",
+    "stem": "From the passage we can see that the writer __________ the Death Valley.",
+    "options": [
+      "appreciates",
+      "is fearful of",
+      "dislikes",
+      "is tired of"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 91,
+    "chapter": "阅读",
+    "stem": "We can infer from the text that humans and animals _____________.",
+    "options": [
+      "depend on one sense in choosing food",
+      "are not satisfied with their food",
+      "choose food in similar ways",
+      "eat entirely different food"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 92,
+    "chapter": "阅读",
+    "stem": "Which of the following eats only one type of food?",
+    "options": [
+      "The white butterfly.",
+      "The small bird.",
+      "The bear.",
+      "The fox."
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 93,
+    "chapter": "阅读",
+    "stem": "Certain animals change their choice of food when ___________.",
+    "options": [
+      "the season changes",
+      "the food color changes",
+      "they move to different places",
+      "they are attracted by different smells"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 94,
+    "chapter": "阅读",
+    "stem": "We can learn from the last paragraph that ____________.",
+    "options": [
+      "food is chosen for a good reason",
+      "French and British food is good",
+      "some people have few choices of food",
+      "some people care little about healthy diet"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 95,
+    "chapter": "阅读",
+    "stem": "Which of the following statements is TRUE according to the passage?",
+    "options": [
+      "The giant panda eats several types of bamboo.",
+      "The fox eats only small animals.",
+      "The bear never eats fruits.",
+      "Most animals have a varied diet."
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 96,
+    "chapter": "阅读",
+    "stem": "In the passage the author’s attitude towards mixed-ability teaching is ___________.",
+    "options": [
+      "critical",
+      "questioning",
+      "approving",
+      "objective"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 97,
+    "chapter": "阅读",
+    "stem": "By “held back” (Line 1,para.1) the author means _____________.",
+    "options": [
+      "made to remain in the same class",
+      "forced to study in the lower class",
+      "drawn to their studies",
+      "prevented from advancing"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 98,
+    "chapter": "阅读",
+    "stem": "The author argues that a teacher’s chief concern should be the development of students’ ____________.",
+    "options": [
+      "personal qualities and social skills",
+      "academic ability and total personality",
+      "learning ability and communicative skills",
+      "intellectual ability"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 99,
+    "chapter": "阅读",
+    "stem": "Which of the following is not mentioned in the third paragraph?",
+    "options": [
+      "Group work gives pupils the opportunity to learn to work together with others.",
+      "Pupils learn to develop their reasoning abilities.",
+      "Group work provides pupils with the opportunity to learn to be capable organizers.",
+      "Pupils also learn how to participate in teaching activities."
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 100,
+    "chapter": "阅读",
+    "stem": "The author’s purpose of writing this passage is to ___________.",
+    "options": [
+      "argue for teaching bright and not-bright pupils in the same class",
+      "recommend pair work and group work for classroom activities",
+      "offer advice on the proper use of the library",
+      "emphasize the importance of appropriate formal classroom teaching"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 101,
+    "chapter": "阅读",
+    "stem": "From the passage we know that our dreams ______________.",
+    "options": [
+      "are imagination of our daily life",
+      "are man’s curious look into the future",
+      "have nothing to do with our feelings",
+      "are to some degree connected with our feelings"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 102,
+    "chapter": "阅读",
+    "stem": "Older children often dream of examinations probably because __________.",
+    "options": [
+      "they are interested in exams",
+      "they are often worried about their studies",
+      "they hope for a better life",
+      "they show much interest in their studies"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 103,
+    "chapter": "阅读",
+    "stem": "According to the writer, the explanations of dreams that some scientists made _______________.",
+    "options": [
+      "are considered interesting, but unreasonable",
+      "give a good answer to the question why we dream",
+      "have some value, though not fully convincing",
+      "have been proved by the findings of their studies"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 104,
+    "chapter": "阅读",
+    "stem": "Which of the following statements is supported by some scientists?",
+    "options": [
+      "Dreams come from “another world”.",
+      "If a person is hungry, he is likely to dream delicious food.",
+      "Direct cause of dreams have been found.",
+      "From dreams we may know people’s wishes."
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 105,
+    "chapter": "阅读",
+    "stem": "Which of the following is the best title for this passage?",
+    "options": [
+      "Why People Dream",
+      "New Findings about Dreams",
+      "How to Carry Out Your Wishes",
+      "Dream, A Look into the Future"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 106,
+    "chapter": "阅读",
+    "stem": "Why must a pop singer have a good manager?",
+    "options": [
+      "To protect him from his fans.",
+      "To look after his business interests.",
+      "To help him to change his “act”.",
+      "To guarantee he can succeed."
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 107,
+    "chapter": "阅读",
+    "stem": "Why must a pop singer work even harder when he has become famous?",
+    "options": [
+      "Because he wants to attract the attention of the public.",
+      "Because he wants to sell more records.",
+      "Because he wants to become popular.",
+      "Because he wants to stay popular."
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 108,
+    "chapter": "阅读",
+    "stem": "For a pop singer, the most important advantage of having fans is that ____________.",
+    "options": [
+      "they make him rich and famous",
+      "they watch him and report everything he does",
+      "they shout and cry very loudly during the performance",
+      "they watch his MTV"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 109,
+    "chapter": "阅读",
+    "stem": "Which of the following is not mentioned in the passage?",
+    "options": [
+      "Show business is as competitive as any other business.",
+      "Pop stars must have body guards to keep them safe.",
+      "The life of a pop singer is not easy.",
+      "Sometimes fans do something unusual towards pop stars."
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 110,
+    "chapter": "阅读",
+    "stem": "To become famous in “show business”, one must ___________.",
+    "options": [
+      "have talent",
+      "work hard",
+      "have a good manager",
+      "all of above"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 111,
+    "chapter": "阅读",
+    "stem": "The passage implies that the telegraph cable was built mainly _________.",
+    "options": [
+      "for oceanographic studies",
+      "for military purposes",
+      "for business considerations",
+      "for investigating the depths of the oceans"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 112,
+    "chapter": "阅读",
+    "stem": "It was __________ that asked Maury for help in oceanographic studies.",
+    "options": [
+      "the American Navy",
+      "some early intercontinental travelers",
+      "those who earned a living from the sea",
+      "the company which proposed to lay an undersea cable"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 113,
+    "chapter": "阅读",
+    "stem": "The aim of voyages Maury encouraged in the 1840s was ___________.",
+    "options": [
+      "to make some sound experiments in the oceans",
+      "to collect samples of sea plants and animals",
+      "to estimate the length of cable that was to be made",
+      "to measure the depths of two oceans"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 114,
+    "chapter": "阅读",
+    "stem": "“Defied” in the 5th paragraph probably means ___________.",
+    "options": [
+      "doubted",
+      "gave proof to",
+      "challenged",
+      "agreed to"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 115,
+    "chapter": "阅读",
+    "stem": "This passage is mainly about ___________.",
+    "options": [
+      "the beginnings of oceanography",
+      "the laying of the first undersea cable",
+      "the investigation of ocean depths",
+      "the early intercontinental communications"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 116,
+    "chapter": "阅读",
+    "stem": "When a language dies, what will also disappear together with it?",
+    "options": [
+      "The natural environment of the world.",
+      "The way the human brain works.",
+      "Much of knowledge of human beings.",
+      "History and wealth of human beings."
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 117,
+    "chapter": "阅读",
+    "stem": "Most of the time, it is impossible to___________.",
+    "options": [
+      "translate words from one language into another language",
+      "understand the written forms of old stories, songs and histories",
+      "pass the rich oral culture from one generation to the next",
+      "say exactly the same thing about the cultural in two languages"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 118,
+    "chapter": "阅读",
+    "stem": "According to the passage, indigenous people ___________.",
+    "options": [
+      "give little help to the environmentalists in protecting natures",
+      "know a great deal about their natural environment",
+      "paid little attention to the ecosystems several thousand years ago",
+      "have no way to keep the knowledge they gained overtime"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 119,
+    "chapter": "阅读",
+    "stem": "The word \"extinct\" in the last paragraph means __________.",
+    "options": [
+      "widely spreading",
+      "no longer existing",
+      "never changing",
+      "fast developing"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 120,
+    "chapter": "阅读",
+    "stem": "What does the passage say about the languages of smaller cultures?",
+    "options": [
+      "They are often replaced by big languages.",
+      "Parents do not use a small language at all.",
+      "They have been dropping out at the same speed.",
+      "Children have no chance to learn them from parents."
+    ],
+    "answer": 0,
+    "explanation": ""
+  }
+]
